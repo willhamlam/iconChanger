@@ -1,0 +1,28 @@
+Codemap Analysis Report
+Generated: 2026-03-12
+Project: IconChanger
+
+=== Initial Scan (no previous codemaps) ===
+
+Files scanned: 18 Swift source files
+Total LOC: ~1,250
+Codemaps created: 5
+
+  docs/CODEMAPS/architecture.md  — system diagram, permission + icon set flow
+  docs/CODEMAPS/frontend.md      — view tree, component table, state bindings
+  docs/CODEMAPS/backend.md       — IconManager methods, API controllers, helper chain
+  docs/CODEMAPS/data.md          — models (IconRes, AppInfo), UserDefaults keys
+  docs/CODEMAPS/dependencies.md  — SPM packages, external services, bundled binaries
+
+=== Key Architecture Notes ===
+
+- macOS 12.3+ SwiftUI app, single window
+- Requires Full Disk Access permission to operate
+- Privileged icon writes via bundled fileicon binary + sudo helper
+- Remote icon source: macOSicons.com (Algolia search index)
+- Auto-update via Sparkle framework
+- 3 Swift packages: Sparkle, SwiftyJSON, LaunchPadManagerDBHelper
+- Localized: English + French
+
+=== No Staleness Warnings ===
+(First scan — no prior codemaps to compare against)
